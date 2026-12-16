@@ -1,0 +1,62 @@
+[
+  {
+    "ats": "greenhouse",
+    "company": "stripe",
+    "id": "8395417",
+    "title": "Account Executive, New Business, UK Financial Services, Banking",
+    "url": "https://stripe.com/jobs/search?gh_jid=8395417",
+    "location": "London",
+    "locations": [
+      "London"
+    ],
+    "department": null,
+    "employmentType": null,
+    "workplaceType": null,
+    "publishedAt": "2026-11-23T08:53:28-05:00",
+    "updatedAt": "2026-12-15T17:30:33-05:00",
+    "requisitionId": "See Opening ID",
+    "remote": false,
+    "scrapedAt": "2026-12-16T10:52:47+00:00",
+    "postedDaysAgo": 22
+  },
+  {
+    "ats": "greenhouse",
+    "company": "stripe",
+    "id": "8284974",
+    "title": "Account Executive - Nordics (Hunter)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8284974",
+    "location": "Sweden (Remote)",
+    "locations": [
+      "Sweden (Remote)"
+    ],
+    "department": null,
+    "employmentType": null,
+    "workplaceType": null,
+    "publishedAt": "2026-10-21T05:47:34-04:00",
+    "updatedAt": "2026-12-15T17:30:27-05:00",
+    "requisitionId": "See Opening ID",
+    "remote": true,
+    "scrapedAt": "2026-12-16T10:52:47+00:00",
+    "postedDaysAgo": 56
+  },
+  {
+    "ats": "greenhouse",
+    "company": "stripe",
+    "id": "8249652",
+    "title": " Account Executive, Platforms (Hunter)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8249652",
+    "location": "London",
+    "locations": [
+      "London"
+    ],
+    "department": null,
+    "employmentType": null,
+    "workplaceType": null,
+    "publishedAt": "2026-10-06T10:23:32-04:00",
+    "updatedAt": "2026-12-15T17:30:25-05:00",
+    "requisitionId": "See Opening ID",
+    "remote": false,
+    "scrapedAt": "2026-12-16T10:52:47+00:00",
+    "postedDaysAgo": 70
+  }
+]

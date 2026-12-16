@@ -1,0 +1,16 @@
+{
+  "boards": [
+    "https://boards.greenhouse.io/stripe",
+    "https://jobs.ashbyhq.com/notion",
+    "lever:spotify"
+  ],
+  "includeDescription": false,
+  "locations": [
+    "Remote"
+  ],
+  "postedWithinDays": 30,
+  "maxJobsPerBoard": 50,
+  "maxResults": 150,
+  "onlyNew": true,
+  "stateName": "my-job-watch"
+}

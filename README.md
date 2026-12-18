@@ -107,6 +107,8 @@ One row per job. Fields in the sample: `ats`, `company`, `department`, `employme
 
 [`output.sample.json`](output.sample.json) holds a few real rows from a recent run, with personal fields blanked and long texts shortened.
 
+**Full sample dataset:** [Tech job postings with full descriptions from 47 company career pages (December 2026)](https://huggingface.co/datasets/wferewrgg/ats-jobs-tech-companies-2026-12) on Hugging Face: 5,317 postings with descriptions, salary ranges where published, and the input that produced them in the dataset card. Open it in the Hugging Face viewer to see every column at scale before you run anything.
+
 ## Run it on a schedule
 
 In Apify Console open the Actor, choose **Schedules**, pick the interval and save the input. Add a webhook or an integration (Slack, email, Google Sheets, Make, Zapier, n8n) under **Integrations** to get the new rows where you work. The [Apify integrations docs](https://docs.apify.com/platform/integrations) list the options.
